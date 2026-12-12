@@ -1,0 +1,2 @@
+# LittleSkinAuth
+一个让你的Minecraft服务端在online-mode=true情况下支持LittleSkin登录的Fabric Mod。以后会支持插件和Forge,NeoForge。
